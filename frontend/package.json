@@ -1,21 +1,17 @@
 {
-  "name": "taskboard-frontend",
-  "version": "1.0.0",
+  "name": "task-manager-frontend",
+  "version": "0.4.0",
   "private": true,
-  "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "lint": "echo \"(add eslint if needed)\""
+    "dev": "parcel index.html --port 3000",
+    "build": "parcel build index.html",
+    "preview": "parcel serve index.html --port 3000"
   },
   "dependencies": {
-    "axios": "^1.7.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.1",
-    "vite": "^5.4.1"
+    "parcel": "^2.12.0"
   }
 }
