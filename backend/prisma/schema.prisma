@@ -1,0 +1,20 @@
+// backend/prisma/schema.prisma
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Task {
+  id        String   @id @default(cuid())
+  title     String
+  description String  @default("")
+  done      Boolean  @default(false)
+  status    String   @default("todo")
+  tags      Json?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
